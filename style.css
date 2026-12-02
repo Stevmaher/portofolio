@@ -2044,3 +2044,45 @@ html:not(.js) .pf .pf-dialog:target {
     padding-bottom: 28px;
   }
 }
+
+/* Project folders: let the real screenshot show above the folder front. */
+.pf .pf-folder-scene {
+  height: 320px;
+}
+.pf .pf-folder-back {
+  inset: 70px 8px 16px;
+}
+.pf .pf-paper {
+  top: 22px;
+  height: 214px;
+}
+.pf .pf-paper-back {
+  transform: translate(-12px, 8px) rotate(-9deg);
+}
+.pf .pf-paper-back small,
+.pf .pf-paper-preview > small {
+  display: none;
+}
+.pf .pf-mini {
+  height: 100%;
+}
+.pf .pf-paper-preview {
+  transform: translate(8px, 0) rotate(4deg);
+}
+.pf .pf-folder-front {
+  inset: 190px 0 0;
+  padding: 16px 20px;
+}
+.pf .pf-folder:hover .pf-paper-preview,
+.pf .pf-folder:focus-visible .pf-paper-preview {
+  transform: translate(10px, -14px) rotate(5deg);
+}
+.pf .pf-folder:hover .pf-paper-back,
+.pf .pf-folder:focus-visible .pf-paper-back {
+  transform: translate(-18px, -6px) rotate(-11deg);
+}
+@media (max-width: 1100px) {
+  .pf .pf-folder-scene {
+    height: 320px;
+  }
+}
