@@ -1682,7 +1682,7 @@ html:not(.js) .pf .pf-dialog:target {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top center;
+  object-position: left top;
   display: block;
   height: 100%;
   object-fit: cover;
@@ -2045,44 +2045,68 @@ html:not(.js) .pf .pf-dialog:target {
   }
 }
 
-/* Project folders: let the real screenshot show above the folder front. */
+/* Project folders: screenshot sits in the folder like a sheet in a pocket. */
 .pf .pf-folder-scene {
-  height: 320px;
+  height: 360px;
 }
 .pf .pf-folder-back {
-  inset: 70px 8px 16px;
+  inset: 62px 6px 12px;
 }
 .pf .pf-paper {
-  top: 22px;
-  height: 214px;
+  top: 14px;
+  height: 238px;
+  left: 9%;
+  right: 9%;
+  padding: 0;
+  overflow: hidden;
 }
 .pf .pf-paper-back {
-  transform: translate(-12px, 8px) rotate(-9deg);
+  left: 12%;
+  right: 12%;
+  top: 28px;
+  font-size: 0;
+  color: transparent;
+  transform: translate(-6px, 4px) rotate(-3deg);
 }
 .pf .pf-paper-back small,
 .pf .pf-paper-preview > small {
   display: none;
 }
 .pf .pf-mini {
+  display: block;
   height: 100%;
+  width: 100%;
+}
+.pf .pf-mini-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+  display: block;
 }
 .pf .pf-paper-preview {
-  transform: translate(8px, 0) rotate(4deg);
+  transform: translate(3px, 0) rotate(1.5deg);
 }
 .pf .pf-folder-front {
-  inset: 190px 0 0;
+  inset: 212px 0 0;
   padding: 16px 20px;
+  background: #262524 !important;
+  backdrop-filter: none;
 }
 .pf .pf-folder:hover .pf-paper-preview,
 .pf .pf-folder:focus-visible .pf-paper-preview {
-  transform: translate(10px, -14px) rotate(5deg);
+  transform: translate(3px, -10px) rotate(1.5deg);
 }
 .pf .pf-folder:hover .pf-paper-back,
 .pf .pf-folder:focus-visible .pf-paper-back {
-  transform: translate(-18px, -6px) rotate(-11deg);
+  transform: translate(-10px, -4px) rotate(-4deg);
 }
 @media (max-width: 1100px) {
   .pf .pf-folder-scene {
-    height: 320px;
+    height: 360px;
   }
+}
+.pf .pf-folder-front:before {
+  background: #262524 !important;
+  backdrop-filter: none;
 }
